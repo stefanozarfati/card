@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stefano Zarfati · O-Service</title>
+<meta name="description" content="Stefano Zarfati — Fondatore O-Service. Orienteering per scuole e team building per aziende.">
+<meta property="og:title" content="Stefano Zarfati · O-Service">
+<meta property="og:description" content="Orienteering per le scuole e team building per le aziende.">
+<meta property="og:image" content="foto.jpg">
+<meta name="theme-color" content="#FF7700">
+<link rel="icon" href="logo.png">
+<style>
+  :root{--o:#FF7700;--ink:#1d1d1f;--mute:#6b6b70;--bg:#f6f4f1;--card:#fff;--line:#e8e4de}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:460px;margin:0 auto;padding:0 18px 40px}
+  header{background:var(--o);height:150px;position:relative}
+  header img.logo{position:absolute;top:16px;right:18px;width:54px;height:auto;background:#fff;border-radius:50%;padding:8px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+  .hero{text-align:center;margin-top:-78px;opacity:0;transform:translateY(10px);animation:in .8s .15s ease-out forwards}
+  .hero img.foto{width:150px;height:150px;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 6px 20px rgba(0,0,0,.15);background:#111}
+  h1{font-size:1.65rem;margin-top:12px;letter-spacing:-.01em}
+  .role{color:var(--mute);font-size:.98rem;margin-top:4px}
+  .role b{color:var(--o);font-weight:600}
+  .actions{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 14px}
+  .actions a{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:.75rem;color:var(--mute)}
+  .actions span.ic{width:54px;height:54px;border-radius:16px;background:var(--card);display:grid;place-items:center;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .actions svg{width:24px;height:24px;fill:none;stroke:var(--o);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .save{display:block;text-align:center;background:var(--o);color:#fff;font-weight:600;padding:15px;border-radius:14px;font-size:1rem;box-shadow:0 4px 14px rgba(255,119,0,.3)}
+  .save:active{transform:scale(.98)}
+  section{margin-top:26px;opacity:0;animation:in .7s ease-out forwards}
+  section:nth-of-type(1){animation-delay:.35s} section:nth-of-type(2){animation-delay:.45s} section:nth-of-type(3){animation-delay:.55s}
+  h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:var(--mute);margin:0 0 10px 4px}
+  .card{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  .video{position:relative;display:block;aspect-ratio:16/9;background:#222 center/cover no-repeat}
+  .video::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(0,0,0,.45))}
+  .play{position:absolute;z-index:1;left:50%;top:50%;transform:translate(-50%,-50%);width:62px;height:62px;border-radius:50%;background:rgba(255,119,0,.92);display:grid;place-items:center}
+  .play::before{content:"";margin-left:5px;border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent}
+  .card .txt{padding:14px 16px}
+  .card .txt strong{display:block;font-size:1.02rem}
+  .card .txt small{color:var(--mute);font-size:.88rem}
+  .row{display:flex;align-items:center;gap:14px;padding:14px 16px;border-top:1px solid var(--line)}
+  .row:first-child{border-top:0}
+  .row .ri{width:40px;height:40px;border-radius:12px;background:#fff3e8;display:grid;place-items:center;flex:none}
+  .row .ri svg{width:20px;height:20px;fill:none;stroke:var(--o);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .row div{flex:1}
+  .row strong{display:block;font-size:.98rem}
+  .row small{color:var(--mute);font-size:.84rem}
+  .row .arr{color:#c8c3bc;font-size:1.3rem}
+  .bio{padding:16px;font-size:.92rem;color:#3a3a3d}
+  .bio li{margin:0 0 6px 18px}
+  footer{text-align:center;color:var(--mute);font-size:.78rem;margin-top:30px}
+  footer a{color:var(--o)}
+  @keyframes in{to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.hero,section{animation:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><img class="logo" src="logo.png" alt="O-Service"></header>
+<main class="wrap">
+
+  <div class="hero">
+    <img class="foto" src="foto.jpg" alt="Stefano Zarfati">
+    <h1>Stefano Zarfati</h1>
+    <p class="role">Fondatore e amministratore unico <b>O-Service</b><br>Formatore federale FISO</p>
+  </div>
+
+  <nav class="actions">
+    <a href="tel:+393338511065"><span class="ic"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>Chiama</a>
+    <a href="https://wa.me/393338511065"><span class="ic"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg></span>WhatsApp</a>
+    <a href="mailto:info@oservice.it"><span class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span>Email</a>
+    <a href="https://www.oservice.it"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg></span>Sito</a>
+  </nav>
+
+  <a class="save" href="stefano-zarfati.vcf" download>Salva contatto in rubrica</a>
+
+  <section>
+    <h2>Per le aziende</h2>
+    <div class="card">
+      <a class="video" href="https://youtu.be/RyTZ2VZz4OU" style="background-image:url('https://img.youtube.com/vi/RyTZ2VZz4OU/hqdefault.jpg')"><span class="play"></span></a>
+      <a class="row" href="https://youtu.be/RyTZ2VZz4OU">
+        <div><strong>Team building outdoor</strong><small>Guarda il video su YouTube</small></div><span class="arr">›</span></a>
+      <a class="row" href="magazine-oservice-aziende.pdf">
+        <span class="ri"><svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6.5a2.5 2.5 0 0 0 0 5H20"/></svg></span>
+        <div><strong>OService per le aziende</strong><small>Il magazine · PDF</small></div><span class="arr">›</span></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Per le scuole</h2>
+    <div class="card">
+      <a class="video" href="https://youtu.be/xrOf5aiq6hg" style="background-image:url('https://img.youtube.com/vi/xrOf5aiq6hg/hqdefault.jpg')"><span class="play"></span></a>
+      <a class="row" href="https://youtu.be/xrOf5aiq6hg">
+        <div><strong>Orienteering a scuola</strong><small>Guarda il video su YouTube</small></div><span class="arr">›</span></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Chi sono</h2>
+    <div class="card">
+      <ul class="bio">
+        <li>Formatore, allenatore, cartografo e tracciatore della Federazione Italiana Sport Orientamento</li>
+        <li>Presidente del CorsaOrientamento Club Roma</li>
+        <li>Lanterna di Bronzo 2023, onorificenza federale FISO</li>
+        <li>Corsi e campi scuola con oltre novanta istituti</li>
+      </ul>
+      <a class="row" href="cv-stefano-zarfati.pdf">
+        <span class="ri"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span>
+        <div><strong>Curriculum vitae</strong><small>Formato europeo · PDF</small></div><span class="arr">›</span></a>
+    </div>
+  </section>
+
+  <footer>O-Service S.r.l. · <a href="https://www.oservice.it">oservice.it</a></footer>
+</main>
+</body>
+</html>
