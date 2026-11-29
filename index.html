@@ -17,12 +17,12 @@
   a{color:inherit;text-decoration:none}
   .wrap{max-width:460px;margin:0 auto;padding:0 18px 40px}
   header{background:var(--o);height:150px;position:relative}
-  header img.logo{position:absolute;top:16px;right:18px;width:54px;height:auto;background:#fff;border-radius:50%;padding:8px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+  header img.logo{position:absolute;top:16px;right:18px;width:clamp(64px,23vw,92px);height:auto;filter:brightness(0) invert(1)}
   .hero{text-align:center;margin-top:-78px;opacity:0;transform:translateY(10px);animation:in .8s .15s ease-out forwards}
   .hero img.foto{width:150px;height:150px;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 6px 20px rgba(0,0,0,.15);background:#111}
   h1{font-size:1.65rem;margin-top:12px;letter-spacing:-.01em}
   .role{color:var(--mute);font-size:.98rem;margin-top:4px}
-  .role b{color:var(--o);font-weight:600}
+  .role b{color:var(--o);font-weight:600;white-space:nowrap}
   .actions{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 14px}
   .actions a{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:.75rem;color:var(--mute)}
   .actions span.ic{width:54px;height:54px;border-radius:16px;background:var(--card);display:grid;place-items:center;box-shadow:0 1px 3px rgba(0,0,0,.08)}
@@ -63,7 +63,7 @@
   <div class="hero">
     <img class="foto" src="foto.jpg" alt="Stefano Zarfati">
     <h1>Stefano Zarfati</h1>
-    <p class="role">Fondatore e amministratore unico <b>O-Service</b><br>Formatore federale FISO</p>
+    <p class="role">Fondatore e amministratore unico <b>O-Service S.r.l.</b><br>Formatore federale FISO</p>
   </div>
 
   <nav class="actions">
@@ -100,10 +100,11 @@
     <h2>Chi sono</h2>
     <div class="card">
       <ul class="bio">
-        <li>Formatore, allenatore, cartografo e tracciatore della Federazione Italiana Sport Orientamento</li>
+        <li>Formatore, allenatore, tracciatore e cartografo della Federazione Italiana Sport Orientamento</li>
         <li>Presidente del CorsaOrientamento Club Roma</li>
         <li>Lanterna di Bronzo 2023, onorificenza federale FISO</li>
         <li>Corsi e campi scuola con oltre novanta istituti</li>
+        <li>Organizzatore di team building per le aziende</li>
       </ul>
       <a class="row" href="cv-stefano-zarfati.pdf">
         <span class="ri"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></span>
